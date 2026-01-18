@@ -1,0 +1,2 @@
+# projegt-ai
+problem
